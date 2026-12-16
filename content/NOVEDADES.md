@@ -11,3 +11,5 @@ Si no lo entendería alguien que solo quiere jugar, no lo pongas.
 - Arreglado: el combate del día se reiniciaba si cerrabas a medias.
 - RED ya no usa el mismo equipo dos días seguidos.
 -->
+
+- En combate ya no sale RED de espaldas: ahora ves a tu propio entrenador lanzando la Poké Ball.
